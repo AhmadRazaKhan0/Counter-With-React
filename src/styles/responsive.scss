@@ -1,0 +1,21 @@
+@media (max-width: 768px) {
+
+  .counter {
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    h2 {
+      font-size: 3rem;
+    }
+
+    .counter-box {
+      flex-direction: column;
+    }
+  }
+
+  button {
+    width: 200px;
+  }
+}
